@@ -2,9 +2,9 @@
 
 <p align="center">
   Новогодняя зима в <b>Silver Palace</b>: снегопад вокруг героя, снег на улицах, крышах и трамваях, следы и хруст под ногами,<br>
-  погода, которая меняется сама, — с праздничным меню на одной кнопке, на языке игры. Для ПК.<br>
+  погода, которая меняется сама, — с праздничным меню на одной кнопке, на языке игры. Для Windows.<br>
   <i>A New Year winter in Silver Palace: snowfall around your hero, snow on streets, roofs and trams, footprints and crunching steps,
-  weather that changes by itself, with a festive in-game menu on one key, in the game's language. For PC.</i>
+  weather that changes by itself, with a festive in-game menu on one key, in the game's language. For Windows.</i>
 </p>
 
 <p align="center">
@@ -90,7 +90,7 @@
 
 ## Совместимость
 
-- ПК, версия игры 1.0.1.21. После обновлений игры может понадобиться новая версия мода. На Android мод не работает.
+- Windows, версия игры 1.0.1.21. После обновлений игры может понадобиться новая версия мода. На Android мод не работает.
 - Возможны конфликты с модами, которые меняют скрипт времени суток и погоды (`s_CSM_TOD_TODSystem`), таблицы шагов
   (`DT_Footstep_Audio_*`) или те же материалы улиц и крыш.
 - В игре должна стоять только одна копия мода.
