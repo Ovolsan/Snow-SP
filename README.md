@@ -19,6 +19,11 @@
 </p>
 
 <p align="center">
+  <img src="images/menu.jpg" width="820" alt="Меню мода"><br>
+  <sub>Меню мода, здесь на английском</sub>
+</p>
+
+<p align="center">
   <img src="images/roofs.jpg" width="49%" alt="Снег на крышах и улицах">
   <img src="images/city.jpg" width="49%" alt="Заснеженный город сверху"><br>
   <sub>Снег на крышах и улицах</sub>
