@@ -13,7 +13,22 @@
   <a href="https://www.patreon.com/cw/Ovolya"><b>❤ Patreon</b></a>
 </p>
 
-<!-- images -->
+<p align="center">
+  <img src="images/flight.jpg" width="820" alt="Снегопад над ночным городом"><br>
+  <sub>Снегопад над ночным городом</sub>
+</p>
+
+<p align="center">
+  <img src="images/roofs.jpg" width="49%" alt="Снег на крышах и улицах">
+  <img src="images/city.jpg" width="49%" alt="Заснеженный город сверху"><br>
+  <sub>Снег на крышах и улицах</sub>
+</p>
+
+<p align="center">
+  <img src="images/street.jpg" width="49%" alt="Улица с трамвайными путями">
+  <img src="images/footprints.jpg" width="49%" alt="Следы на снегу"><br>
+  <sub>Улица с трамвайными путями · Следы на снегу</sub>
+</p>
 
 ---
 
