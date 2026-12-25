@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ovolsan/Silver-Palace-Snow-SP/releases/latest"><b>⬇ Скачать</b></a> ·
+  <a href="https://github.com/Ovolsan/Snow-SP/releases/latest"><b>⬇ Скачать</b></a> ·
   <a href="https://discord.com/invite/2beTUPzyxe"><b>💬 Discord</b></a> ·
   <a href="https://www.patreon.com/cw/Ovolya"><b>❤ Patreon</b></a>
 </p>
@@ -72,7 +72,7 @@
 ## Установка
 
 1. Поставьте обход защиты от сторонних модов (есть в [моём Discord](https://discord.com/invite/2beTUPzyxe) или лаунчеры модов с таким функционалом, например [Aurora](https://gamebanana.com/tools/25428) или [Silverium](https://gamebanana.com/tools/25427)).
-2. Скачайте архив `Snow_SP_<версия>.zip` из [последнего релиза](https://github.com/Ovolsan/Silver-Palace-Snow-SP/releases/latest).
+2. Скачайте архив `Snow_SP_<версия>.zip` из [последнего релиза](https://github.com/Ovolsan/Snow-SP/releases/latest).
 3. Закройте игру и распакуйте папку `Snow SP` в папку модов игры:
    `…\Silver Palace\SilverPalace\Content\Paks\Mods\`
    (если папки `Mods` нет, создайте её). С лаунчером Aurora — в `…\Content\Paks\Auroramods\`.
@@ -106,7 +106,7 @@
 
 ## Вопросы и ошибки
 
-Пишите в [Discord](https://discord.com/invite/2beTUPzyxe) или в [Issues](https://github.com/Ovolsan/Silver-Palace-Snow-SP/issues).
+Пишите в [Discord](https://discord.com/invite/2beTUPzyxe) или в [Issues](https://github.com/Ovolsan/Snow-SP/issues).
 Нажмите в меню «Отчёт для автора мода» и приложите файлы `OSnow_Status.txt` и `OSnow_Surfaces.txt` из папки `SilverPalace\Saved`.
 
 Поддержать автора: [Patreon](https://www.patreon.com/cw/Ovolya).
